@@ -1,38 +1,47 @@
-ALPINE-ASCENTS (Batch 2604D)
-Official repository for the ALPINE-ASCENTS semester-end E-Project developed by Batch 2604D. This project is built as a responsive, Single-Page-Application (SPA) informational portal dedicated to mountaineering, climbing techniques, safety guidelines, and expedition clubs.
+# ALPINE ASCENTS
 
-🌐 Live Deployment
-The live demo of this project will be hosted directly via GitHub Pages from this repository.
+A mountaineering guide website. Aptech eProject, Batch 2604d, 1st Semester.
 
-📖 Project Overview
-Alpine Ascents is a leader in the mountaineering and climbing industry, focused on setting high guiding standards and helping climbers achieve their goals safely.
+**Live site:** https://arif2604d-kasdjfk.github.io/E_Project-ALPINE-ASCENTS-Batch-2604d/
 
-In line with our project requirements, this website provides a user-friendly, responsive, and cross-browser compatible experience covering:
-Mountaineering Guide: Detailed sections on History, Types/Styles, Techniques, Sheltering, and Hazards.
-Records & Developments: Notable mountaineering records and the latest updates in the field.
-Clubs & Locations: Information on mountaineering groups and organizations, integrated with the HTML5 Geolocation API to display locations and camp success stories.
-Media Gallery: A curated collection of informative images and videos.
-General Guidelines: Essential safety rules and tips for climbers.
+## About
+This website gives information about mountaineering in one place: history, types and styles, techniques, sheltering, hazards, records, expeditions, clubs, gallery, news and guidelines.
 
-Interactive UI Features:
-A continuous scrolling ticker at the bottom showing the current date, time, and user location (via HTML5 Geolocation).
-A visitor counter displayed at the top right corner beside the logo.
-Smooth hover states, active click color changes, and fade-in/fade-out menu transitions.
+## Features
+- Multi-page responsive website (12 pages)
+- Common header and footer on all pages
+- Hover effects and animations
+- Image and video gallery with filters
+- Interactive map of base camps and clubs
+- "Show My Location" button
+- Safety checklist download
+- Contact form and Google Map
+- Date and time ticker
 
-🛠️ Built With (Tech Stack)
-In accordance with our semester syllabus, this project is a pure frontend application (no backend) built using:
-HTML5 (including Geolocation API & semantic markup)
-CSS3 (responsive layouts & animations)
-JavaScript (DOM manipulation, interactivity, ticker, and visitor count)
-Bootstrap (responsive grid and UI components)
-SEO (on-page optimization and metadata best practices)
-GitHub (version control and GitHub Pages deployment)
+## Built With
+HTML5, CSS3 and JavaScript
 
-👥 Team: ALPINE-ASCENTS
-Batch: 2604D
-Arif Nasir — Team Leader
-Saudah — Team Member
-Warda — Team Member
-Ifra — Team Member
-Maham — Team Member
-Dur-e-Shehwar — Team Member
+## Folders
+- `css/` - global and page styles
+- `js/` - JavaScript files
+- `images/` - page images
+- `videos/` - gallery videos
+- `References/` - page screenshots
+
+## Team
+| Member | Pages |
+|---|---|
+| Arif Nasir (Team Leader) | Home, Expeditions |
+| Sauda | Types & Styles, Techniques |
+| Durr-e-Shehwar | Hazards, Records |
+| Iqra | About, Contact |
+| Maham | News, Sheltering |
+| Warda | Gallery, History |
+
+## Notes
+- No database or login is needed.
+- We made a multi-page website, not a Single Page Application.
+- The visitor count and ticker location are sample values.
+
+## Project Duration
+12 December 2026 to 28 December 2026
