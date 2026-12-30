@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery — ALPINE ASCENTS</title>
+<link href="images/logo/favicon.png" rel="icon" type="image/png"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="css/global.css" rel="stylesheet"/>
+<link href="css/gallery.css" rel="stylesheet"/>
+</head>
+<body class="gallery-page">
+<!-- Global Sticky Top Navigation -->
+<header class="site-header" id="top-nav">
+<div class="site-header__bar">
+<a class="site-brand" href="index.html"><span class="material-symbols-outlined">landscape</span><span>ALPINE ASCENTS</span></a>
+<nav class="site-nav"><a class="site-nav__link" href="index.html">Home</a><a class="site-nav__link" href="about.html">About</a><div class="site-drop"><button class="site-nav__link" type="button">Explore <span class="material-symbols-outlined">expand_more</span></button><div class="site-drop__panel"><div class="site-drop__box"><a class="site-nav__link" href="history.html">History</a><a class="site-nav__link" href="types.html">Types &amp; Styles</a><a class="site-nav__link" href="techniques.html">Techniques</a><a class="site-nav__link" href="sheltering.html">Sheltering</a><a class="site-nav__link" href="hazards.html">Hazards</a><a class="site-nav__link" href="records.html">Records</a></div></div></div><a class="site-nav__link" href="expeditions.html">Expeditions</a><a class="site-nav__link is-active" href="gallery.html">Gallery</a><a class="site-nav__link" href="news.html">News</a><a class="site-nav__link" href="contact.html">Contact</a></nav>
+<div class="site-header__side">
+<div class="climbers-badge"><span class="climbers-badge__dot"></span><span>Climbers Online: <strong id="visitor-count">1,428</strong></span></div>
+<button aria-label="Open menu" class="site-menu-btn" id="mobile-menu-btn" type="button"><span class="material-symbols-outlined">menu</span></button>
+</div>
+</div>
+<div class="site-menu hidden" id="mobile-menu"><a class="site-menu__link" href="index.html">Home</a><a class="site-menu__link" href="about.html">About</a><a class="site-menu__link" href="expeditions.html">Expeditions</a><a class="site-menu__link is-active" href="gallery.html">Gallery</a><a class="site-menu__link" href="news.html">News</a><a class="site-menu__link" href="contact.html">Contact</a><p>Explore</p><a class="site-menu__link" href="history.html">History</a><a class="site-menu__link" href="types.html">Types &amp; Styles</a><a class="site-menu__link" href="techniques.html">Techniques</a><a class="site-menu__link" href="sheltering.html">Sheltering</a><a class="site-menu__link" href="hazards.html">Hazards</a><a class="site-menu__link" href="records.html">Records</a></div>
+</header>
+<main class="site-main gallery-main" id="main-content">
+<!-- Cover: looping video, scroll par lock -->
+<section class="cover-lock gallery-hero">
+<video autoplay="" class="gallery-hero-video" loop="" muted="" playsinline="" poster="videos/summit-ridge.jpg" preload="metadata">
+<source src="videos/summit-ridge.mp4" type="video/mp4"/>
+</video>
+<div class="gallery-hero-box"></div>
+<div class="gallery-hero-box-2">
+<div class="gallery-hero-box-3">
+<div class="gallery-hero-tag">
+<span class="material-symbols-outlined gallery-hero-icon" data-icon="photo_camera">photo_camera</span>
+<span>Visual Archive</span>
+</div>
+<h1 class="gallery-hero-title">
+          Moments Above The Clouds.
+        </h1>
+<p class="gallery-hero-text">
+          Dispatches from high-altitude ridges, glaciated passes, and quiet bivouacs. Curated photography and expedition film stills from our global climbing teams.
+        </p>
+<div class="gallery-hero-row">
+<a class="gallery-hero-link" href="#reel"><span>Watch The Reel ↓</span></a>
+<a class="gallery-hero-link-2" href="#archive"><span>Browse Frames</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured reel -->
+<section class="reel" id="reel">
+<div class="reel-box">
+<div class="reel-box-2">
+<span class="reel-label">FEATURED REEL</span>
+<h2 class="reel-heading">Expedition films, in motion.</h2>
+<p class="reel-text">Short cuts from the ridge, the bivouac and the first light on the summit. Pick a film and press play.</p>
+</div>
+<div class="reel-grid">
+<div class="reel-box-3">
+<div class="ambient-shadow reel-card">
+<video class="reel-video" controls="" id="reel-player" playsinline="" poster="videos/summit-ridge.jpg" preload="metadata" src="videos/summit-ridge.mp4"></video>
+</div>
+<div class="reel-box-4">
+<h3 class="reel-subheading" id="reel-title">Summit Ridge at First Light</h3>
+<p class="reel-text-2" id="reel-meta">Himalayan crest · 0:10</p>
+</div>
+</div>
+<div class="reel-stack">
+<button class="reel-item active reel-btn" data-meta="Himalayan crest · 0:10" data-poster="videos/summit-ridge.jpg" data-src="videos/summit-ridge.mp4" data-title="Summit Ridge at First Light" type="button">
+<img alt="Summit ridge reel thumbnail" class="reel-img" src="videos/summit-ridge.jpg"/>
+<span><span class="reel-label-2">Summit Ridge</span><span class="reel-label-3">Himalayan crest · 0:10</span></span>
+</button>
+<button class="reel-item reel-btn" data-meta="High camp above the glacier · 0:10" data-poster="videos/base-camp.jpg" data-src="videos/base-camp.mp4" data-title="Night at High Camp" type="button">
+<img alt="Base camp reel thumbnail" class="reel-img" src="videos/base-camp.jpg"/>
+<span><span class="reel-label-2">High Camp</span><span class="reel-label-3">High camp above the glacier · 0:10</span></span>
+</button>
+<button class="reel-item reel-btn" data-meta="Alpine valley at sunrise · 0:10" data-poster="videos/alpine-dawn.jpg" data-src="videos/alpine-dawn.mp4" data-title="Alpine Dawn" type="button">
+<img alt="Alpine dawn reel thumbnail" class="reel-img" src="videos/alpine-dawn.jpg"/>
+<span><span class="reel-label-2">Alpine Dawn</span><span class="reel-label-3">Alpine valley at sunrise · 0:10</span></span>
+</button>
+</div>
+</div>
+<div class="reel-grid-2">
+<div><p class="reel-text-3" data-count="">7</p><p class="reel-text-2">Archive Frames</p></div>
+<div><p class="reel-text-3" data-count="">3</p><p class="reel-text-2">Reel Films</p></div>
+<div><p class="reel-text-3" data-count="">5</p><p class="reel-text-2">Collections</p></div>
+</div>
+</div>
+</section>
+<div class="gallery-box" id="archive">
+<span class="gallery-label">THE ARCHIVE</span>
+<h2 class="font-headline-md-mobile gallery-heading">Frames from the field.</h2>
+</div>
+<!-- Category Filter Tabs -->
+<section class="gallery-section-3">
+<div aria-label="Gallery Categories" class="gallery-section-3-row" role="tablist">
+<button class="filter-tab active gallery-section-3-btn" data-filter="All" type="button">
+          All
+        </button>
+<button class="filter-tab gallery-section-3-btn" data-filter="Mountains" type="button">
+          Mountains
+        </button>
+<button class="filter-tab gallery-section-3-btn" data-filter="Expeditions" type="button">
+          Expeditions
+        </button>
+<button class="filter-tab gallery-section-3-btn" data-filter="Climbing" type="button">
+          Climbing
+        </button>
+<button class="filter-tab gallery-section-3-btn" data-filter="Camping" type="button">
+          Camping
+        </button>
+<button class="filter-tab gallery-section-3-btn-2" data-filter="Videos" type="button">
+<span class="material-symbols-outlined gallery-section-3-icon" data-icon="play_circle">play_circle</span>
+<span>Videos</span>
+</button>
+</div>
+</section>
+<!-- Masonry / Editorial Grid Layout -->
+<section class="gallery-section-4">
+<div class="gallery-section-4-box" id="gallery-grid">
+<!-- Item 1: Mountains (Tall) -->
+<article class="gallery-item gallery-section-4-card gallery-hover" data-category="Mountains" data-credit="Photo by Tenzing Sherpa" data-location="Khumbu Valley, Nepal · 6,812m" data-title="Dawn on Ama Dablam" data-type="image">
+<div class="gallery-section-4-box-2">
+<img alt="A dramatic high-altitude photograph of Ama Dablam's snow-covered granite ridge bathed in soft golden morning light above a sea of clouds. The scene features crisp alpine air, deep teal shadows in the valley below, and warm sand-toned sunlight on the summit pyramid, captured in a clean, modern editorial mountaineering style." class="gallery-section-4-img" src="images/gallery/Khumbu Valley.jpg"/>
+<div class="gallery-section-4-stack">
+<div class="gallery-section-4-row">
+<span class="gallery-section-4-label">
+<span class="material-symbols-outlined gallery-section-4-icon" data-icon="open_in_full">open_in_full</span>
+</span>
+</div>
+<div>
+<span class="gallery-section-4-label-2">Mountains</span>
+<h3 class="gallery-section-4-subheading">Dawn on Ama Dablam</h3>
+<p class="gallery-section-4-text">Khumbu Valley, Nepal · 6,812m</p>
+</div>
+</div>
+</div>
+</article>
+<!-- Item 2: Videos (Landscape) -->
+<article class="gallery-item gallery-section-4-card gallery-hover" data-category="Videos" data-credit="Film by Alpine Ascents Media" data-location="Everest Basecamp, Nepal · 5,486m" data-title="Crossing the Khumbu Icefall" data-type="video" data-video="videos/base-camp.mp4">
+<div class="gallery-section-4-box-3">
+<img alt="A cinematic wide-angle still of mountaineers in dark teal and warm sand down suits crossing an aluminum ladder over a deep glacial crevasse in the Khumbu Icefall. Bright, diffused high-altitude daylight illuminates towering seracs of pale blue ice, matching a clean, modern editorial outdoor aesthetic." class="gallery-section-4-img" src="images/gallery/Everest Basecamp.jpg"/>
+<div class="gallery-section-4-row-2">
+<span class="gallery-section-4-label-3">
+<span class="material-symbols-outlined gallery-section-4-icon-2" data-icon="play_arrow" data-weight="fill" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</span>
+</div>
+<div class="gallery-section-4-tag">
+<span class="material-symbols-outlined gallery-section-4-icon-3" data-icon="videocam">videocam</span>
+<span>03:42</span>
+</div>
+<div class="gallery-section-4-stack-2">
+<span class="gallery-section-4-label-4">Videos</span>
+<h3 class="gallery-section-4-subheading">Crossing the Khumbu Icefall</h3>
+<p class="gallery-section-4-text">Everest Basecamp, Nepal · 5,486m</p>
+</div>
+</div>
+</article>
+<!-- Item 3: Climbing (Square) -->
+<article class="gallery-item gallery-section-4-card gallery-hover" data-category="Climbing" data-credit="Photo by Claire Moreau" data-location="Chamonix, France · 4,250m" data-title="Mixed Ice on Mont Blanc" data-type="image">
+<div class="gallery-section-4-box-4">
+<img alt="An action-focused editorial photograph of an alpinist ascending a steep vertical ice and granite couloir on Mont Blanc. The climber wears a dark teal hardshell jacket and helmet, swinging twin ice tools into translucent blue ice under crisp morning light, framed with clean minimalist composition." class="gallery-section-4-img" src="images/gallery/Chamonix, France.jpg"/>
+<div class="gallery-section-4-stack">
+<div class="gallery-section-4-row">
+<span class="gallery-section-4-label">
+<span class="material-symbols-outlined gallery-section-4-icon" data-icon="open_in_full">open_in_full</span>
+</span>
+</div>
+<div>
+<span class="gallery-section-4-label-2">Climbing</span>
+<h3 class="gallery-section-4-subheading">Mixed Ice on Mont Blanc</h3>
+<p class="gallery-section-4-text">Chamonix, France · 4,250m</p>
+</div>
+</div>
+</div>
+</article>
+<!-- Item 4: Camping (Landscape) -->
+<article class="gallery-item gallery-section-4-card gallery-hover" data-category="Camping" data-credit="Photo by Mateo Silva" data-location="Cordillera Blanca, Peru · 5,100m" data-title="High Camp Under the Milky Way" data-type="image">
+<div class="gallery-section-4-box-5">
+<img alt="A serene twilight photograph of two warm sand-colored expedition tents pitched on a flat snowy glacier plateau in the Cordillera Blanca. Soft amber light glows from inside the tents against deep forest-teal evening shadows and jagged snow-capped peaks in the background." class="gallery-section-4-img" src="images/gallery/Cordillera Blanca.jpg"/>
+<div class="gallery-section-4-stack">
+<div class="gallery-section-4-row">
+<span class="gallery-section-4-label">
+<span class="material-symbols-outlined gallery-section-4-icon" data-icon="open_in_full">open_in_full</span>
+</span>
+</div>
+<div>
+<span class="gallery-section-4-label-2">Camping</span>
+<h3 class="gallery-section-4-subheading">High Camp Under the Milky Way</h3>
+<p class="gallery-section-4-text">Cordillera Blanca, Peru · 5,100m</p>
+</div>
+</div>
+</div>
+</article>
+<!-- Item 5: Expeditions (Tall) -->
+<article class="gallery-item gallery-section-4-card gallery-hover" data-category="Expeditions" data-credit="Photo by Marcus Vance" data-location="Alaska Range, USA · 5,240m" data-title="Rope Team on Denali's West Buttress" data-type="image">
+<div class="gallery-section-4-box-2">
+<img alt="A minimalist editorial photograph of a four-person rope team trekking single-file across a vast, sunlit snowfield on Denali's West Buttress. Long shadows stretch across wind-sculpted snow, with clean off-white tones and deep teal atmospheric haze over distant Alaskan peaks." class="gallery-section-4-img" src="images/gallery/Alaska Range.jpg"/>
+<div class="gallery-section-4-stack">
+<div class="gallery-section-4-row">
+<span class="gallery-section-4-label">
+<span class="material-symbols-outlined gallery-section-4-icon" data-icon="open_in_full">open_in_full</span>
+</span>
+</div>
+<div>
+<span class="gallery-section-4-label-2">Expeditions</span>
+<h3 class="gallery-section-4-subheading">Rope Team on Denali's West Buttress</h3>
+<p class="gallery-section-4-text">Alaska Range, USA · 5,240m</p>
+</div>
+</div>
+</div>
+</article>
+<!-- Item 6: Videos (Square) -->
+<article class="gallery-item gallery-section-4-card gallery-hover" data-category="Videos" data-credit="Film by Alpine Ascents Media" data-location="Mendoza, Argentina · 6,961m" data-title="Summit Ridge: Aconcagua" data-type="video" data-video="videos/alpine-dawn.mp4">
+<div class="gallery-section-4-box-4">
+<img alt="A crisp high-altitude video still looking down the windswept summit ridge of Aconcagua at sunrise. An alpinist stands near the crest in a dark teal expedition parka, framed by warm sand-colored rock and vast clouds below, in a clean modern outdoor aesthetic." class="gallery-section-4-img" src="images/gallery/Mendoza.jpg"/>
+<div class="gallery-section-4-row-2">
+<span class="gallery-section-4-label-3">
+<span class="material-symbols-outlined gallery-section-4-icon-2" data-icon="play_arrow" data-weight="fill" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</span>
+</div>
+<div class="gallery-section-4-tag">
+<span class="material-symbols-outlined gallery-section-4-icon-3" data-icon="videocam">videocam</span>
+<span>05:18</span>
+</div>
+<div class="gallery-section-4-stack-2">
+<span class="gallery-section-4-label-4">Videos</span>
+<h3 class="gallery-section-4-subheading">Summit Ridge: Aconcagua</h3>
+<p class="gallery-section-4-text">Mendoza, Argentina · 6,961m</p>
+</div>
+</div>
+</article>
+<!-- Item 7: Mountains (Landscape) -->
+<article class="gallery-item gallery-section-4-card gallery-hover" data-category="Mountains" data-credit="Photo by Elena Rostova" data-location="El Chaltén, Argentina · 3,405m" data-title="Patagonian Granite Spires" data-type="image">
+<div class="gallery-section-4-box-3">
+<img alt="A sweeping editorial landscape of Fitz Roy and the Patagonian granite spires catching alpenglow at dawn. Soft pastel clouds drift past sheer rock faces while a tranquil glacial lagoon in the foreground reflects the deep forest-teal and warm sand tones of the mountain." class="gallery-section-4-img" src="images/gallery/El Chaltén, Argentina.jpg"/>
+<div class="gallery-section-4-stack">
+<div class="gallery-section-4-row">
+<span class="gallery-section-4-label">
+<span class="material-symbols-outlined gallery-section-4-icon" data-icon="open_in_full">open_in_full</span>
+</span>
+</div>
+<div>
+<span class="gallery-section-4-label-2">Mountains</span>
+<h3 class="gallery-section-4-subheading">Patagonian Granite Spires</h3>
+<p class="gallery-section-4-text">El Chaltén, Argentina · 3,405m</p>
+</div>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Field notes -->
+<section class="gallery-section-5">
+<div class="gallery-section-5-box">
+<div class="gallery-section-5-box-2">
+<span class="gallery-section-5-label">FIELD NOTES</span>
+<h2 class="gallery-section-5-heading">Shooting at altitude.</h2>
+</div>
+<div class="gallery-section-5-grid">
+<div class="ambient-shadow gallery-section-5-card">
+<span class="material-symbols-outlined gallery-section-5-icon" data-icon="battery_charging_full">battery_charging_full</span>
+<h3 class="gallery-section-5-subheading">Keep batteries warm</h3>
+<p class="gallery-section-5-text">Cold drains cells fast. Carry spares in an inner pocket against your body and swap them in as the camera chills.</p>
+</div>
+<div class="ambient-shadow gallery-section-5-card">
+<span class="material-symbols-outlined gallery-section-5-icon" data-icon="wb_twilight">wb_twilight</span>
+<h3 class="gallery-section-5-subheading">Chase the blue hour</h3>
+<p class="gallery-section-5-text">The soft light just before sunrise and after sunset gives snow its colour. Midday glare flattens every ridge.</p>
+</div>
+<div class="ambient-shadow gallery-section-5-card">
+<span class="material-symbols-outlined gallery-section-5-icon" data-icon="filter_hdr">filter_hdr</span>
+<h3 class="gallery-section-5-subheading">Give the scale a person</h3>
+<p class="gallery-section-5-text">A single climber on the ridge tells the viewer how big the mountain really is. Leave room in the frame.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA -->
+<section class="gallery-section-6">
+<div class="gallery-section-6-stack">
+<div>
+<h2 class="font-headline-md-mobile gallery-section-6-heading">Have a summit story of your own?</h2>
+<p class="gallery-section-6-text">Send us your frames and we may feature them in the next archive.</p>
+</div>
+<a class="gallery-section-6-link" href="contact.html"><span>Share Your Moment →</span></a>
+</div>
+</section>
+</main>
+<!-- Lightbox Modal -->
+<div aria-labelledby="lightbox-title" aria-modal="true" class="hidden gallery-box-2" id="lightbox-modal" role="dialog">
+<div class="gallery-card">
+<button aria-label="Close lightbox" class="gallery-btn" id="lightbox-close" type="button">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+<div class="gallery-grid">
+<div class="gallery-row">
+<img alt="A high-resolution mountaineering expedition photograph displayed in the gallery lightbox, featuring crisp alpine light, snow-covered ridges, and a clean editorial outdoor aesthetic." class="gallery-img" id="lightbox-img" src="images/gallery/Khumbu Valley.jpg"/>
+<video class="hidden gallery-video" controls="" id="lightbox-video" playsinline=""></video>
+<div class="hidden gallery-box-3" id="lightbox-video-badge">
+<div class="gallery-row-2">
+<span class="material-symbols-outlined gallery-icon" data-icon="play_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+<span class="gallery-label-2">Playing Expedition Reel</span>
+</div>
+</div>
+</div>
+<div class="gallery-stack">
+<div>
+<span class="gallery-label-3" id="lightbox-category">Mountains</span>
+<h2 class="gallery-heading-2" id="lightbox-title">Title</h2>
+<p class="gallery-text" id="lightbox-location">Location</p>
+<p class="gallery-text-2" id="lightbox-credit">Credit</p>
+</div>
+<div class="gallery-row-3">
+<button class="gallery-btn-2" id="lightbox-prev" type="button">
+<span class="material-symbols-outlined gallery-icon-2" data-icon="arrow_back">arrow_back</span>
+<span>Prev</span>
+</button>
+<button class="gallery-btn-3" id="lightbox-next" type="button">
+<span>Next</span>
+<span class="material-symbols-outlined gallery-icon-2" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="site-footer">
+<div class="site-footer__inner">
+<div><a class="site-footer__logo" href="index.html">ALPINE ASCENTS</a><p>© 2025 ALPINE ASCENTS. All rights reserved.</p></div>
+<nav class="site-footer__menu"><a href="about.html">About</a><a href="expeditions.html">Expeditions</a><a href="expeditions.html#interactive-map">Clubs &amp; Organizations</a><a class="is-active" aria-current="page" href="gallery.html">Gallery</a><a href="news.html">Latest News</a><a href="contact.html">Contact</a></nav>
+</div>
+</footer>
+<div class="site-ticker">
+<div class="site-ticker__inner">
+<span><span class="material-symbols-outlined">schedule</span><span data-clock-format="default" data-live-clock="" id="live-datetime">Loading time...</span></span>
+<span><span class="material-symbols-outlined">location_on</span><span id="live-location">Base Camp Telemetry: Chamonix / Khumbu (45.9237° N, 6.8694° E)</span></span>
+</div>
+</div>
+<script src="js/global.js"></script>
+<script src="js/gallery.js"></script>
+</body>
+</html>

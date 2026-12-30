@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact — ALPINE ASCENTS</title>
+<link href="images/logo/favicon.png" rel="icon" type="image/png"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="css/global.css" rel="stylesheet"/>
+<link href="css/contact.css" rel="stylesheet"/>
+</head>
+<body class="contact-page">
+<!-- TopNavBar -->
+<header class="site-header" id="top-nav">
+<div class="site-header__bar">
+<a class="site-brand" href="index.html"><span class="material-symbols-outlined">landscape</span><span>ALPINE ASCENTS</span></a>
+<nav class="site-nav"><a class="site-nav__link" href="index.html">Home</a><a class="site-nav__link" href="about.html">About</a><div class="site-drop"><button class="site-nav__link" type="button">Explore <span class="material-symbols-outlined">expand_more</span></button><div class="site-drop__panel"><div class="site-drop__box"><a class="site-nav__link" href="history.html">History</a><a class="site-nav__link" href="types.html">Types &amp; Styles</a><a class="site-nav__link" href="techniques.html">Techniques</a><a class="site-nav__link" href="sheltering.html">Sheltering</a><a class="site-nav__link" href="hazards.html">Hazards</a><a class="site-nav__link" href="records.html">Records</a></div></div></div><a class="site-nav__link" href="expeditions.html">Expeditions</a><a class="site-nav__link" href="gallery.html">Gallery</a><a class="site-nav__link" href="news.html">News</a><a class="site-nav__link is-active" href="contact.html">Contact</a></nav>
+<div class="site-header__side">
+<div class="climbers-badge"><span class="climbers-badge__dot"></span><span>Climbers Online: <strong id="visitor-count">1,428</strong></span></div>
+<button aria-label="Open menu" class="site-menu-btn" id="mobile-menu-btn" type="button"><span class="material-symbols-outlined">menu</span></button>
+</div>
+</div>
+<div class="site-menu hidden" id="mobile-menu"><a class="site-menu__link" href="index.html">Home</a><a class="site-menu__link" href="about.html">About</a><a class="site-menu__link" href="expeditions.html">Expeditions</a><a class="site-menu__link" href="gallery.html">Gallery</a><a class="site-menu__link" href="news.html">News</a><a class="site-menu__link is-active" href="contact.html">Contact</a><p>Explore</p><a class="site-menu__link" href="history.html">History</a><a class="site-menu__link" href="types.html">Types &amp; Styles</a><a class="site-menu__link" href="techniques.html">Techniques</a><a class="site-menu__link" href="sheltering.html">Sheltering</a><a class="site-menu__link" href="hazards.html">Hazards</a><a class="site-menu__link" href="records.html">Records</a></div>
+</header>
+<main class="site-main contact-main" id="main-content">
+<!-- Editorial Hero Section -->
+<section class="contact-hero">
+<div class="contact-hero-grid">
+<div class="contact-hero-box">
+<div class="contact-hero-tag">
+<span class="material-symbols-outlined contact-hero-icon">compass_calibration</span>
+<span>Expedition Desk &amp; Base Camp</span>
+</div>
+<h1 class="contact-hero-title">
+            Your Next Adventure Starts Here.
+          </h1>
+<p class="contact-hero-text">
+            Whether you are planning a guided 8,000-meter summit, inquiring about private alpine instruction, or connecting with our Seattle headquarters, our expedition specialists are ready to assist.
+          </p>
+</div>
+<div class="contact-hero-box-2">
+<div class="contact-hero-card">
+<img alt="A serene, sunlit alpine base camp nestled beneath towering snow-capped granite peaks in the Pacific Northwest. Crisp morning light illuminates canvas expedition tents and coiled climbing ropes on a rocky moraine. The color palette blends warm sand tones, deep forest teal, and natural stone, evoking a clean, modern light-mode editorial mountaineering aesthetic." class="contact-hero-img" src="images/Contact/Main.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Contact Grid: Form + Organization Details -->
+<section class="contact-section-2">
+<div class="contact-section-2-box">
+<div class="contact-section-2-grid">
+<!-- Left Column: Contact Form (7 cols) -->
+<div class="contact-section-2-card">
+<div class="contact-section-2-box-2">
+<h2 class="contact-section-2-heading">Send an Expedition Inquiry</h2>
+<p class="contact-section-2-text">
+                Complete the form below and a senior mountain guide or logistics coordinator will respond within 24 hours.
+              </p>
+</div>
+<form class="contact-section-2-form" id="contact-form">
+<div class="contact-section-2-grid-2">
+<div>
+<label class="contact-section-2-label" for="full-name">Full name</label>
+<input class="contact-section-2-input" id="full-name" name="full-name" placeholder="Elena Vance" required="" type="text"/>
+</div>
+<div>
+<label class="contact-section-2-label" for="email">Email address</label>
+<input class="contact-section-2-input" id="email" name="email" placeholder="elena@example.com" required="" type="email"/>
+</div>
+</div>
+<div>
+<label class="contact-section-2-label" for="subject">Subject</label>
+<select class="contact-section-2-input-2" id="subject" name="subject">
+<option value="expedition-booking">Expedition Booking &amp; Availability</option>
+<option value="gear-consultation">Technical Gear &amp; Preparation</option>
+<option value="private-guiding">Private Alpine Guiding</option>
+<option value="press-media">Press, Media &amp; Partnerships</option>
+<option value="general">General Inquiry</option>
+</select>
+</div>
+<div>
+<label class="contact-section-2-label" for="message">Message</label>
+<textarea class="contact-section-2-input-3" id="message" name="message" placeholder="Tell us about your climbing background, target peaks, and preferred dates..." required="" rows="5"></textarea>
+</div>
+<div class="contact-section-2-stack">
+<p class="contact-section-2-text-2">
+<span class="material-symbols-outlined contact-section-2-icon">verified_user</span>
+<span>Protected by our expedition privacy charter.</span>
+</p>
+<button class="contact-section-2-btn" type="submit">
+<span>Send Message</span>
+<span class="material-symbols-outlined contact-section-2-icon-2">send</span>
+</button>
+</div>
+<div class="hidden contact-section-2-card-2" id="form-feedback">
+                Thank you. Your inquiry has been logged with our Seattle Expedition Desk.
+              </div>
+</form>
+</div>
+<!-- Right Column: Organization Details, Base Camp & Socials (5 cols) -->
+<div class="contact-section-2-box-3">
+<!-- Contact Details Card -->
+<div class="contact-section-2-card-3">
+<div>
+<span class="contact-section-2-label-2">Direct Channels</span>
+<h3 class="contact-section-2-subheading">Organization Contact</h3>
+</div>
+<div class="contact-section-2-box-4">
+<div class="contact-section-2-row">
+<div class="contact-section-2-row-2">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<p class="contact-section-2-text-3">Expedition Desk</p>
+<p class="contact-section-2-text">+1 (206) 326-8989</p>
+<p class="contact-section-2-text-4">Mon–Fri, 8:00 AM – 5:00 PM PST</p>
+</div>
+</div>
+<div class="contact-section-2-row">
+<div class="contact-section-2-row-2">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="contact-section-2-text-3">General &amp; Climb Inquiries</p>
+<p class="contact-section-2-text">climb@alpineascents.com</p>
+</div>
+</div>
+<div class="contact-section-2-row">
+<div class="contact-section-2-row-2">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="contact-section-2-text-3">Headquarters &amp; Base Camp</p>
+<p class="contact-section-2-text">109 W Mercer St, Seattle, WA 98119</p>
+<p class="contact-section-2-text-4">47.6245° N, 122.3586° W</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Dark Atmospheric Base Camp & Socials Card -->
+<div class="contact-section-2-card-4">
+<div>
+<span class="contact-section-2-label-3">
+                  Global Community
+                </span>
+<h3 class="contact-section-2-subheading-2">Follow Our Ascents</h3>
+<p class="contact-section-2-text-5">
+                  Live summit dispatches, seasonal route conditions, and expedition photography from our guides in the field.
+                </p>
+</div>
+<div class="contact-section-2-grid-3">
+<a class="contact-section-2-link" href="#">
+<span class="material-symbols-outlined contact-section-2-icon-3">photo_camera</span>
+<span class="contact-section-2-label-4">Instagram</span>
+</a>
+<a class="contact-section-2-link" href="#">
+<span class="material-symbols-outlined contact-section-2-icon-3">play_circle</span>
+<span class="contact-section-2-label-4">YouTube</span>
+</a>
+<a class="contact-section-2-link" href="#">
+<span class="material-symbols-outlined contact-section-2-icon-3">public</span>
+<span class="contact-section-2-label-4">X / Dispatch</span>
+</a>
+<a class="contact-section-2-link" href="#">
+<span class="material-symbols-outlined contact-section-2-icon-3">work</span>
+<span class="contact-section-2-label-4">LinkedIn</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Map Section -->
+<section class="contact-section-3">
+<div class="contact-section-3-box">
+<div class="contact-section-3-stack">
+<div>
+<span class="contact-section-3-label">Seattle Headquarters</span>
+<h2 class="contact-section-3-heading">Visit Our Gear &amp; Briefing Center</h2>
+</div>
+<a class="contact-section-3-link" href="https://maps.google.com/?q=109+W+Mercer+St+Seattle+WA" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined contact-section-3-icon">directions</span>
+<span>Open in Maps</span>
+</a>
+</div>
+<div class="contact-section-3-card">
+<div class="contact-section-3-box-2">
+<iframe class="contact-map" title="ALPINE ASCENTS HQ map" src="https://www.google.com/maps?q=109+W+Mercer+St,+Seattle,+WA+98119&amp;output=embed" loading="lazy" allowfullscreen></iframe>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="site-footer">
+<div class="site-footer__inner">
+<div><a class="site-footer__logo" href="index.html">ALPINE ASCENTS</a><p>© 2025 ALPINE ASCENTS. All rights reserved.</p></div>
+<nav class="site-footer__menu"><a href="about.html">About</a><a href="expeditions.html">Expeditions</a><a href="expeditions.html#interactive-map">Clubs &amp; Organizations</a><a href="gallery.html">Gallery</a><a href="news.html">Latest News</a><a class="is-active" aria-current="page" href="contact.html">Contact</a></nav>
+</div>
+</footer>
+<div class="site-ticker">
+<div class="site-ticker__inner">
+<span><span class="material-symbols-outlined">schedule</span><span data-clock-format="default" data-live-clock="" id="live-datetime">Loading time...</span></span>
+<span><span class="material-symbols-outlined">location_on</span><span id="live-location">Base Camp Telemetry: Chamonix / Khumbu (45.9237° N, 6.8694° E)</span></span>
+</div>
+</div>
+<script src="js/global.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>
